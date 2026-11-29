@@ -13,6 +13,7 @@ An overlay that ports the volumetric fog and lighting from **Derivative** to **E
 * Added **Volumetric Lighting** from Derivative.
 * Added **Volumetric Fog** from Derivative.
 * Made the **Commands** Universal
+* Added **Film Mode** From Derivative.
 
 ## Read This Before Installing
 
