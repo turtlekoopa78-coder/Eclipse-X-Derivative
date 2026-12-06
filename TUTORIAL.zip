@@ -1,0 +1,5 @@
+Make sure you match your path as the one below
+
+C:\Users\%USERPROFILE%\Downloads\Fusion\Eclipse-Derivative-Fusion-overlay
+
+Place Eclipse Shader on the Fusion folder, then run "build_pack.bat"

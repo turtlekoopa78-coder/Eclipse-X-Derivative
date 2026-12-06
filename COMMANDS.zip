@@ -1,2 +1,0 @@
-paste this into cmd
-cd /d "%USERPROFILE%\Downloads\Fusion\Eclipse-Derivative-Fusion-overlay" && py apply_fusion.py ..\Eclipse-Shader-Unstable.zip
