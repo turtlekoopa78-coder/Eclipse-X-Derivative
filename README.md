@@ -12,9 +12,5 @@ An overlay that ports the volumetric fog and lighting from **Derivative** to **E
 
 * Added **Volumetric Lighting** from Derivative.
 * Added **Volumetric Fog** from Derivative.
-* Made the **Commands** Universal
 * Added **Film Mode** From Derivative.
-
-## Read This Before Installing
-
-* Read the README as it is the Tutorial on how to Install the Port.
+* Added a **Bat File** to build the pack without commands.
