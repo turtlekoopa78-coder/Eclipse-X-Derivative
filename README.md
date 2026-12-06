@@ -4,8 +4,9 @@ An overlay that ports the volumetric fog and lighting from **Derivative** to **E
 
 ## Preview
 
-<img width="800" alt="Eclipse-X-Derivative Preview 1" src="https://github.com/user-attachments/assets/7dddb732-d223-4afb-bca1-6d3776f2229f
-" />
+
+<img width="800" alt="Eclipse-X-Derivative Preview 1" src="https://github.com/user-attachments/assets/b38c0222-f85f-4785-91b1-126dbab0c7df" />
+
 
 <img width="800" alt="Eclipse-X-Derivative Preview 2" src="https://github.com/user-attachments/assets/4bb53249-bf5e-4709-8bdc-4177565649d7" />
 
